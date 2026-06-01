@@ -1,0 +1,13 @@
+{
+  "name": "WeatherAgent",
+  "description": "Provides a short summary and a single JSON block with weather fields.",
+  "endpoint": "http://127.0.0.1:8001/rpc",
+  "methods": [
+    "generate_weather"
+  ],
+  "auth": {
+    "scheme": "apiKey",
+    "in": "header",
+    "name": "X-API-KEY"
+  }
+}

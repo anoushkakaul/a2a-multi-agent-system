@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "city": "Delhi",
+    "date": "2025-09-30",
+    "runtime_seconds": null
+  },
+  "transcript": [
+    {
+      "speaker": "PlannerAgent",
+      "content": "Please provide weather for Delhi on 2025-09-30",
+      "ts": "2025-09-17T21:06:08.637680"
+    },
+    {
+      "speaker": "WeatherAgent",
+      "content": "Delhi is expected to have a warm and sunny day on September 30, 2025.\n\n```json\n{\n  \"city\": \"Delhi\",\n  \"date\": \"2025-09-30\",\n  \"condition\": \"Sunny\",\n  \"temp_c\": 32,\n  \"chances_of_precipitation\": 10,\n  \"advice\": \"Stay hydrated and wear sunscreen when outdoors.\"\n}\n```",
+      "ts": "2025-09-17T21:06:10.016011"
+    },
+    {
+      "speaker": "PlannerAgent",
+      "content": "{\n  \"summary\": \"Warm and sunny day in Delhi with low chance of rain.\",\n  \"decision\": \"Plan outdoors\",\n  \"plan\": [\n    \"Meet at a park or outdoor venue with shade (e.g., Lodhi Gardens) at 9 AM to avoid peak heat.\",\n    \"Engage in light activities like walking or seated discussions for 1.5 hours.\",\n    \"Take a 30-minute hydration break with water and snacks.\",\n    \"Conclude with a final 1-hour activity or discussion, ending by 12:30 PM.\"\n  ],\n  \"reason\": \"Sunny weather with low precipitation risk allows for outdoor activities, but early start and hydration breaks mitigate heat impact.\",\n  \"followup\": \"Remind attendees to bring water bottles, wear sunscreen, and carry light clothing.\"\n}",
+      "ts": "2025-09-17T21:06:12.034120"
+    },
+    {
+      "speaker": "PlannerAgent",
+      "content": "Plan outdoors — Sunny weather with low precipitation risk allows for outdoor activities, but early start and hydration breaks mitigate heat impact.",
+      "ts": "2025-09-17T21:06:12.034139"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "PlannerAgent",
+  "description": "Generative planner: consumes weather JSON and returns a plan JSON.",
+  "endpoint": "http://127.0.0.1:8002/rpc",
+  "methods": [
+    "plan_from_weather"
+  ],
+  "auth": {
+    "scheme": "apiKey",
+    "in": "header",
+    "name": "X-API-KEY"
+  }
+}
